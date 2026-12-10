@@ -1,0 +1,5729 @@
+[
+{
+ "model": "tienda.configuraciontienda",
+ "pk": 1,
+ "fields": {
+  "whatsapp": "59160272781",
+  "direccion": "Calle Uyustus, entre Calatayud y Munaypata, La Paz",
+  "horario": "Lunes a sábado, 9:00 a 19:30",
+  "qr_pago": "config/qr-pago.png",
+  "aviso_superior": "Envíos a todo el país | Zapatos 100% brasileños de calidad",
+  "portada_titulo": "Nueva colección de calzado brasileño",
+  "portada_bajada": "Estilo, comodidad y calidad en cada paso",
+  "portada_foto": "config/portada.jpg",
+  "catalogo_pdf": "",
+  "instrucciones_pago": "Escanea el QR con la app de tu banco, paga el total exacto y sube aquí la foto del comprobante."
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 1,
+ "fields": {
+  "nombre": "Pegada",
+  "logo": "marcas/pegada.png"
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 6,
+ "fields": {
+  "nombre": "Freezini",
+  "logo": "marcas/freezini.png"
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 8,
+ "fields": {
+  "nombre": "Sandder",
+  "logo": "marcas/sandder.png"
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 9,
+ "fields": {
+  "nombre": "Federland",
+  "logo": "marcas/federland.png"
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 10,
+ "fields": {
+  "nombre": "Jhosary",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 11,
+ "fields": {
+  "nombre": "Bottier",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 12,
+ "fields": {
+  "nombre": "Colferds",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 13,
+ "fields": {
+  "nombre": "Humbers",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 14,
+ "fields": {
+  "nombre": "Nexford",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 15,
+ "fields": {
+  "nombre": "Calfer's",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 16,
+ "fields": {
+  "nombre": "D'Angeles",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 17,
+ "fields": {
+  "nombre": "Nike",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 18,
+ "fields": {
+  "nombre": "Dynamic",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 19,
+ "fields": {
+  "nombre": "Adidas",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 20,
+ "fields": {
+  "nombre": "New Balance",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.marca",
+ "pk": 21,
+ "fields": {
+  "nombre": "Victor",
+  "logo": ""
+ }
+},
+{
+ "model": "tienda.categoria",
+ "pk": 1,
+ "fields": {
+  "nombre": "Formal",
+  "orden": 1
+ }
+},
+{
+ "model": "tienda.categoria",
+ "pk": 2,
+ "fields": {
+  "nombre": "Casual",
+  "orden": 1
+ }
+},
+{
+ "model": "tienda.categoria",
+ "pk": 3,
+ "fields": {
+  "nombre": "Botas",
+  "orden": 2
+ }
+},
+{
+ "model": "tienda.categoria",
+ "pk": 4,
+ "fields": {
+  "nombre": "Sport",
+  "orden": 3
+ }
+},
+{
+ "model": "tienda.categoria",
+ "pk": 5,
+ "fields": {
+  "nombre": "Botin",
+  "orden": 1
+ }
+},
+{
+ "model": "tienda.categoria",
+ "pk": 6,
+ "fields": {
+  "nombre": "Zapato",
+  "orden": 2
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 12,
+ "fields": {
+  "codigo": "IN01",
+  "nombre": "Bittier Negro Planta Blanca",
+  "slug": "bottier-bittier-negro-planta-blanca-negro",
+  "marca": 11,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in01.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:32.207Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 13,
+ "fields": {
+  "codigo": "IN02",
+  "nombre": "Bittier Castaño Planta Blanca",
+  "slug": "bottier-bittier-castano-planta-blanca-castano",
+  "marca": 11,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Castaño",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in02.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:32.266Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 14,
+ "fields": {
+  "codigo": "IN03",
+  "nombre": "Bittier Cafe Planta Blanca",
+  "slug": "bottier-bittier-cafe-planta-blanca-cafe",
+  "marca": 11,
+  "genero": "mujer",
+  "categoria": 1,
+  "color": "Café",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in03.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:32.331Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 15,
+ "fields": {
+  "codigo": "IN04",
+  "nombre": "Bittier Negro Sport P. Blanca",
+  "slug": "bottier-bittier-negro-sport-p-blanca-negro",
+  "marca": 11,
+  "genero": "mujer",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in04.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:32.393Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 16,
+ "fields": {
+  "codigo": "IN05",
+  "nombre": "Sport Café",
+  "slug": "bottier-sport-cafe-cafe",
+  "marca": 11,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Café",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in05.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:32.481Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 17,
+ "fields": {
+  "codigo": "IN06",
+  "nombre": "Oxford Camel Liso",
+  "slug": "colferds-oxford-camel-liso-camel",
+  "marca": 12,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Camel",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in06.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:32.564Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 18,
+ "fields": {
+  "codigo": "IN07",
+  "nombre": "Oxford Negro Liso",
+  "slug": "colferds-oxford-negro-liso-negro",
+  "marca": 12,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "best",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in07.jpg",
+  "destacado": true,
+  "activo": true,
+  "creado": "2026-12-10T18:29:32.644Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 19,
+ "fields": {
+  "codigo": "IN08",
+  "nombre": "Linea en el Medio",
+  "slug": "colferds-linea-en-el-medio-negro",
+  "marca": 12,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in08.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:32.723Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 20,
+ "fields": {
+  "codigo": "IN09",
+  "nombre": "Con Linea y Grabado",
+  "slug": "colferds-con-linea-y-grabado-negro",
+  "marca": 12,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in09.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:32.802Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 21,
+ "fields": {
+  "codigo": "IN10",
+  "nombre": "Oxford Negro con Linea",
+  "slug": "colferds-oxford-negro-con-linea-negro",
+  "marca": 12,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in10.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:32.891Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 22,
+ "fields": {
+  "codigo": "IN11",
+  "nombre": "Liso Negro",
+  "slug": "colferds-liso-negro-negro",
+  "marca": 12,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in11.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:32.965Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 23,
+ "fields": {
+  "codigo": "IN12",
+  "nombre": "Federland Negro Mocasin",
+  "slug": "federland-federland-negro-mocasin-negro",
+  "marca": 9,
+  "genero": "mujer",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in12.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:33.030Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 24,
+ "fields": {
+  "codigo": "IN13",
+  "nombre": "Federland P.blanca Camel",
+  "slug": "federland-federland-pblanca-camel-camel",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Camel",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in13.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:33.108Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 25,
+ "fields": {
+  "codigo": "IN14",
+  "nombre": "Federland P.blanca Café",
+  "slug": "federland-federland-pblanca-cafe-cafe",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Café",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in14.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:33.185Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 26,
+ "fields": {
+  "codigo": "IN15",
+  "nombre": "Federland P.blanca Negro",
+  "slug": "federland-federland-pblanca-negro-negro",
+  "marca": 9,
+  "genero": "mujer",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in15.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:33.264Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 27,
+ "fields": {
+  "codigo": "IN16",
+  "nombre": "Botin Plano Negro",
+  "slug": "federland-botin-plano-negro-negro",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in16.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:33.344Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 28,
+ "fields": {
+  "codigo": "IN17",
+  "nombre": "Botin de Seguridad Negro Gamusa",
+  "slug": "federland-botin-de-seguridad-negro-gamusa-negro",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in17.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:33.409Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 29,
+ "fields": {
+  "codigo": "IN18",
+  "nombre": "Botin de Seguridad Negro",
+  "slug": "federland-botin-de-seguridad-negro-negro",
+  "marca": 9,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in18.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:33.490Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 30,
+ "fields": {
+  "codigo": "IN19",
+  "nombre": "Botin Plano Liso Café",
+  "slug": "federland-botin-plano-liso-cafe-cafe",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Café",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in19.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:33.572Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 31,
+ "fields": {
+  "codigo": "IN20",
+  "nombre": "Zapato Gamusa Café",
+  "slug": "federland-zapato-gamusa-cafe-cafe",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Café",
+  "precio": "360.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in20.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:33.652Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 32,
+ "fields": {
+  "codigo": "IN21",
+  "nombre": "Botin Gamusa Azul",
+  "slug": "federland-botin-gamusa-azul-azul",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Azul",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in21.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:33.725Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 33,
+ "fields": {
+  "codigo": "IN22",
+  "nombre": "Botin Plano Gamusa Senisa",
+  "slug": "federland-botin-plano-gamusa-senisa-senisa",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Senisa",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "best",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in22.jpg",
+  "destacado": true,
+  "activo": true,
+  "creado": "2026-12-10T18:29:33.800Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 34,
+ "fields": {
+  "codigo": "IN23",
+  "nombre": "Botin Plano Gamusa Plomo",
+  "slug": "federland-botin-plano-gamusa-plomo-plomo",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Plomo",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in23.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:33.889Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 35,
+ "fields": {
+  "codigo": "IN24",
+  "nombre": "Botin Plano Corugado Negro",
+  "slug": "federland-botin-plano-corugado-negro-negro",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in24.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:33.997Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 36,
+ "fields": {
+  "codigo": "IN25",
+  "nombre": "Plano Plomo y Rojo",
+  "slug": "federland-plano-plomo-y-rojo-negro2",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Negro2",
+  "precio": "360.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in25.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:34.195Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 37,
+ "fields": {
+  "codigo": "IN26",
+  "nombre": "Sport Negro con Planta Veis",
+  "slug": "federland-sport-negro-con-planta-veis-negro",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in26.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:34.305Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 38,
+ "fields": {
+  "codigo": "IN27",
+  "nombre": "Sport Cafe con Planta Veis",
+  "slug": "federland-sport-cafe-con-planta-veis-cafe",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Café",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in27.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:34.449Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 39,
+ "fields": {
+  "codigo": "IN28",
+  "nombre": "Sport Tofi con Planta Veis",
+  "slug": "federland-sport-tofi-con-planta-veis-tofi",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Tofi",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in28.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:34.525Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 40,
+ "fields": {
+  "codigo": "IN29",
+  "nombre": "Sport Plano Café",
+  "slug": "federland-sport-plano-cafe-cafe",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Café",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "best",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in29.jpg",
+  "destacado": true,
+  "activo": true,
+  "creado": "2026-12-10T18:29:34.614Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 41,
+ "fields": {
+  "codigo": "IN30",
+  "nombre": "Sport Plano Tofi",
+  "slug": "federland-sport-plano-tofi-tofi",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Tofi",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "best",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in30.jpg",
+  "destacado": true,
+  "activo": true,
+  "creado": "2026-12-10T18:29:34.698Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 42,
+ "fields": {
+  "codigo": "IN31",
+  "nombre": "Sport Plano Negro",
+  "slug": "federland-sport-plano-negro-negro",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "best",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in31.jpg",
+  "destacado": true,
+  "activo": true,
+  "creado": "2026-12-10T18:29:34.778Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 43,
+ "fields": {
+  "codigo": "IN32",
+  "nombre": "Zapato Niños Negro",
+  "slug": "federland-zapato-ninos-negro-negro",
+  "marca": 9,
+  "genero": "mujer",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "360.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in32.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:34.855Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 44,
+ "fields": {
+  "codigo": "IN33",
+  "nombre": "Zapato Taco Liso Negro",
+  "slug": "federland-zapato-taco-liso-negro-negro",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "360.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in33.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:34.936Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 45,
+ "fields": {
+  "codigo": "IN34",
+  "nombre": "Zapato Plano Liso Negro",
+  "slug": "federland-zapato-plano-liso-negro-negro",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "360.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "best",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in34.jpg",
+  "destacado": true,
+  "activo": true,
+  "creado": "2026-12-10T18:29:35.016Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 46,
+ "fields": {
+  "codigo": "IN35",
+  "nombre": "Zapato Camel Liso",
+  "slug": "federland-zapato-camel-liso-camel",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Camel",
+  "precio": "360.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in35.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:35.093Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 47,
+ "fields": {
+  "codigo": "IN36",
+  "nombre": "Zapato Plano Corrugado Café",
+  "slug": "federland-zapato-plano-corrugado-cafe-cafe",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Café",
+  "precio": "360.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "best",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in36.jpg",
+  "destacado": true,
+  "activo": true,
+  "creado": "2026-12-10T18:29:35.174Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 48,
+ "fields": {
+  "codigo": "IN37",
+  "nombre": "Zapato Plano Corugado Negro",
+  "slug": "federland-zapato-plano-corugado-negro-negro",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "360.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in37.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:35.256Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 49,
+ "fields": {
+  "codigo": "IN38",
+  "nombre": "Zapato Plano Corrugado Camel",
+  "slug": "federland-zapato-plano-corrugado-camel-camel",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Camel",
+  "precio": "360.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in38.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:35.329Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 50,
+ "fields": {
+  "codigo": "IN39",
+  "nombre": "Botin Chelsi Negro",
+  "slug": "federland-botin-chelsi-negro-negro",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in39.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:35.423Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 51,
+ "fields": {
+  "codigo": "IN40",
+  "nombre": "Zapato Plano Liso Negro P.livino",
+  "slug": "federland-zapato-plano-liso-negro-plivino-negro",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "360.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in40.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:35.494Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 52,
+ "fields": {
+  "codigo": "IN41",
+  "nombre": "Zapato Plano U Corrugado",
+  "slug": "federland-zapato-plano-u-corrugado-negro",
+  "marca": 9,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "360.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in41.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:35.590Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 53,
+ "fields": {
+  "codigo": "IN42",
+  "nombre": "Zapato Sport Castaño",
+  "slug": "freezini-zapato-sport-castano-castano",
+  "marca": 6,
+  "genero": "mujer",
+  "categoria": 2,
+  "color": "Castaño",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in42.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:35.666Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 54,
+ "fields": {
+  "codigo": "IN43",
+  "nombre": "Sport Negro Planta Veis",
+  "slug": "freezini-sport-negro-planta-veis-negro",
+  "marca": 6,
+  "genero": "mujer",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in43.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:35.756Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 55,
+ "fields": {
+  "codigo": "IN44",
+  "nombre": "Botin Café",
+  "slug": "freezini-botin-cafe-cafe",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Café",
+  "precio": "480.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in44.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:35.850Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 56,
+ "fields": {
+  "codigo": "IN45",
+  "nombre": "Zapato Negro P. Blanca",
+  "slug": "freezini-zapato-negro-p-blanca-negro",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in45.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:35.947Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 57,
+ "fields": {
+  "codigo": "IN46",
+  "nombre": "Zapato Cafe P. Blanca",
+  "slug": "freezini-zapato-cafe-p-blanca-cafe",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Café",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in46.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:36.031Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 58,
+ "fields": {
+  "codigo": "IN47",
+  "nombre": "Zapato Ladrillo P. Blanca",
+  "slug": "freezini-zapato-ladrillo-p-blanca-ladrillo",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Ladrillo",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in47.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:36.125Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 59,
+ "fields": {
+  "codigo": "IN48",
+  "nombre": "Zapato Camel P. Blanca",
+  "slug": "freezini-zapato-camel-p-blanca-camel",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Camel",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in48.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:36.212Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 60,
+ "fields": {
+  "codigo": "IN49",
+  "nombre": "Zapato Negro P. Blanca P",
+  "slug": "freezini-zapato-negro-p-blanca-p-negro",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in49.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:36.305Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 61,
+ "fields": {
+  "codigo": "IN50",
+  "nombre": "Zapato Camel P. Blanca P",
+  "slug": "freezini-zapato-camel-p-blanca-p-camel",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Camel",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in50.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:36.398Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 62,
+ "fields": {
+  "codigo": "IN51",
+  "nombre": "Zapato Cafe Liso Tco",
+  "slug": "freezini-zapato-cafe-liso-tco-cafe",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Café",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in51.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:36.487Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 63,
+ "fields": {
+  "codigo": "IN52",
+  "nombre": "Casual Gamusa Café Puntos",
+  "slug": "freezini-casual-gamusa-cafe-puntos-cafe",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Café",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in52.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:36.577Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 64,
+ "fields": {
+  "codigo": "IN53",
+  "nombre": "Sport Negro Negra",
+  "slug": "freezini-sport-negro-negra-negro",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in53.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:36.679Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 65,
+ "fields": {
+  "codigo": "IN54",
+  "nombre": "Sport Camel P. Blanca Tenis",
+  "slug": "freezini-sport-camel-p-blanca-tenis-camel",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Camel",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in54.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:36.786Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 66,
+ "fields": {
+  "codigo": "IN55",
+  "nombre": "Sport Camel P. Blanca",
+  "slug": "freezini-sport-camel-p-blanca-camel",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Camel",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in55.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:36.897Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 67,
+ "fields": {
+  "codigo": "IN56",
+  "nombre": "Sport Negro P. Negra",
+  "slug": "freezini-sport-negro-p-negra-negro",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in56.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:36.992Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 68,
+ "fields": {
+  "codigo": "IN57",
+  "nombre": "Sport Castaño Planta Veis",
+  "slug": "freezini-sport-castano-planta-veis-castano",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Castaño",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in57.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:37.118Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 69,
+ "fields": {
+  "codigo": "IN58",
+  "nombre": "Sport Café Planta Café",
+  "slug": "freezini-sport-cafe-planta-cafe-cafe",
+  "marca": 6,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Café",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in58.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:37.209Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 70,
+ "fields": {
+  "codigo": "IN59",
+  "nombre": "Sport Camel Planta Café",
+  "slug": "freezini-sport-camel-planta-cafe-cafe",
+  "marca": 6,
+  "genero": "mujer",
+  "categoria": 2,
+  "color": "Café",
+  "precio": "470.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in59.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:37.318Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 71,
+ "fields": {
+  "codigo": "IN60",
+  "nombre": "Botin Gamusa Negro",
+  "slug": "sandder-botin-gamusa-negro-negro",
+  "marca": 8,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "480.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in60.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:37.406Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 72,
+ "fields": {
+  "codigo": "IN61",
+  "nombre": "Botin Gamusa Café",
+  "slug": "sandder-botin-gamusa-cafe-cafe",
+  "marca": 8,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Café",
+  "precio": "480.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in61.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:37.491Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 73,
+ "fields": {
+  "codigo": "IN62",
+  "nombre": "Botin Negro",
+  "slug": "humbers-botin-negro-negro",
+  "marca": 13,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in62.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:37.574Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 74,
+ "fields": {
+  "codigo": "IN63",
+  "nombre": "Zapato Liso Café",
+  "slug": "humbers-zapato-liso-cafe-cafe",
+  "marca": 13,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Café",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in63.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:37.649Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 75,
+ "fields": {
+  "codigo": "IN64",
+  "nombre": "Zapato Oxford Negro",
+  "slug": "humbers-zapato-oxford-negro-negro",
+  "marca": 13,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in64.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:37.730Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 76,
+ "fields": {
+  "codigo": "IN65",
+  "nombre": "Zapato Oxford Café",
+  "slug": "humbers-zapato-oxford-cafe-cafe",
+  "marca": 13,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Café",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in65.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:37.813Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 77,
+ "fields": {
+  "codigo": "IN66",
+  "nombre": "Zapato Oxford Camel",
+  "slug": "humbers-zapato-oxford-camel-camel",
+  "marca": 13,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Camel",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in66.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:37.923Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 78,
+ "fields": {
+  "codigo": "IN67",
+  "nombre": "Zapato Negro Grabado en Punta",
+  "slug": "humbers-zapato-negro-grabado-en-punta-negro",
+  "marca": 13,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in67.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:38.072Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 79,
+ "fields": {
+  "codigo": "IN68",
+  "nombre": "Liso Camel",
+  "slug": "humbers-liso-camel-camel",
+  "marca": 13,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Camel",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in68.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:38.184Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 80,
+ "fields": {
+  "codigo": "IN69",
+  "nombre": "Costura en Medio Negro",
+  "slug": "humbers-costura-en-medio-negro-negro",
+  "marca": 13,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in69.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:38.272Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 81,
+ "fields": {
+  "codigo": "IN70",
+  "nombre": "Costura en Medio Camel",
+  "slug": "humbers-costura-en-medio-camel-camel",
+  "marca": 13,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Camel",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in70.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:38.353Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 82,
+ "fields": {
+  "codigo": "IN71",
+  "nombre": "Doble Linea Negro",
+  "slug": "humbers-doble-linea-negro-negro",
+  "marca": 13,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in71.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:38.430Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 83,
+ "fields": {
+  "codigo": "IN72",
+  "nombre": "Doble Linea Café",
+  "slug": "humbers-doble-linea-cafe-cafe",
+  "marca": 13,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Café",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in72.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:38.514Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 84,
+ "fields": {
+  "codigo": "IN73",
+  "nombre": "Liso Cobre",
+  "slug": "humbers-liso-cobre-cobre",
+  "marca": 13,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Cobre",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in73.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:38.601Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 85,
+ "fields": {
+  "codigo": "IN74",
+  "nombre": "Bota Taco 7 Negro",
+  "slug": "jhosary-bota-taco-7-negro-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in74.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:38.699Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 86,
+ "fields": {
+  "codigo": "IN75",
+  "nombre": "Bota Taco 7 Camel",
+  "slug": "jhosary-bota-taco-7-camel-camel",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Camel",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in75.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:38.790Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 87,
+ "fields": {
+  "codigo": "IN76",
+  "nombre": "Botin Terraplen con Detalle",
+  "slug": "jhosary-botin-terraplen-con-detalle-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in76.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:38.872Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 88,
+ "fields": {
+  "codigo": "IN77",
+  "nombre": "Botin Plno con Liga P Gruesa",
+  "slug": "jhosary-botin-plno-con-liga-p-gruesa-camel",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Camel",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in77.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:38.949Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 89,
+ "fields": {
+  "codigo": "IN78",
+  "nombre": "Botin Plno con Liga P Gruesa",
+  "slug": "jhosary-botin-plno-con-liga-p-gruesa-negro",
+  "marca": 10,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in78.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:39.030Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 90,
+ "fields": {
+  "codigo": "IN79",
+  "nombre": "Bota 3/4",
+  "slug": "jhosary-bota-34-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in79.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:39.097Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 91,
+ "fields": {
+  "codigo": "IN80",
+  "nombre": "Botin N. Guato P. Gruesa",
+  "slug": "jhosary-botin-n-guato-p-gruesa-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in80.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:39.181Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 92,
+ "fields": {
+  "codigo": "IN81",
+  "nombre": "Bota Planta Militar Negro",
+  "slug": "jhosary-bota-planta-militar-negro-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in81.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:39.248Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 93,
+ "fields": {
+  "codigo": "IN82",
+  "nombre": "Botin Planta Gruesa Militr",
+  "slug": "jhosary-botin-planta-gruesa-militr-negro",
+  "marca": 10,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in82.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:39.332Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 94,
+ "fields": {
+  "codigo": "IN83",
+  "nombre": "Botin Plano Guato Liso P.g",
+  "slug": "jhosary-botin-plano-guato-liso-pg-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in83.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:39.410Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 95,
+ "fields": {
+  "codigo": "IN84",
+  "nombre": "Plano con Guato P Puntos",
+  "slug": "jhosary-plano-con-guato-p-puntos-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in84.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:39.492Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 96,
+ "fields": {
+  "codigo": "IN85",
+  "nombre": "P. Militar N. Guato con Detalle",
+  "slug": "jhosary-p-militar-n-guato-con-detalle-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in85.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:39.574Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 97,
+ "fields": {
+  "codigo": "IN86",
+  "nombre": "Botin con Taco 7 Evilla",
+  "slug": "jhosary-botin-con-taco-7-evilla-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in86.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:39.656Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 98,
+ "fields": {
+  "codigo": "IN87",
+  "nombre": "Botin Liso Planta Militar",
+  "slug": "jhosary-botin-liso-planta-militar-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in87.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:39.722Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 99,
+ "fields": {
+  "codigo": "IN88",
+  "nombre": "Botin Liso Planta Gruesa Liso",
+  "slug": "jhosary-botin-liso-planta-gruesa-liso-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in88.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:39.804Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 100,
+ "fields": {
+  "codigo": "IN89",
+  "nombre": "Botin con Evilla y Liga Cobre",
+  "slug": "jhosary-botin-con-evilla-y-liga-cobre-cobre",
+  "marca": 10,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Cobre",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in89.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:39.879Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 101,
+ "fields": {
+  "codigo": "IN90",
+  "nombre": "Botin con Evilla y Liga Cafe",
+  "slug": "jhosary-botin-con-evilla-y-liga-cafe-cafe",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Café",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in90.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:39.955Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 102,
+ "fields": {
+  "codigo": "IN91",
+  "nombre": "Botin con Evilla y Liga Negro",
+  "slug": "jhosary-botin-con-evilla-y-liga-negro-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in91.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.036Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 103,
+ "fields": {
+  "codigo": "IN92",
+  "nombre": "Botin con Liga Negro P Gruesa",
+  "slug": "jhosary-botin-con-liga-negro-p-gruesa-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in92.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.116Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 104,
+ "fields": {
+  "codigo": "IN93",
+  "nombre": "Botin Plano con Evilla P Puntos",
+  "slug": "jhosary-botin-plano-con-evilla-p-puntos-negro",
+  "marca": 10,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in93.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.194Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 105,
+ "fields": {
+  "codigo": "IN94",
+  "nombre": "Plano Liso Mocasin Negro P G",
+  "slug": "jhosary-plano-liso-mocasin-negro-p-g-negro",
+  "marca": 10,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.199Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 106,
+ "fields": {
+  "codigo": "IN95",
+  "nombre": "Zapato Negro",
+  "slug": "jhosary-zapato-negro-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in95.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.260Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 107,
+ "fields": {
+  "codigo": "IN96",
+  "nombre": "Bota con Planta Militar Café",
+  "slug": "jhosary-bota-con-planta-militar-cafe-cafe",
+  "marca": 10,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Café",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in96.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.321Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 108,
+ "fields": {
+  "codigo": "IN97",
+  "nombre": "Bota con Planta Militar Negro",
+  "slug": "jhosary-bota-con-planta-militar-negro-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in97.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:40.399Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 109,
+ "fields": {
+  "codigo": "IN98",
+  "nombre": "Bota con Taco 7",
+  "slug": "jhosary-bota-con-taco-7-cobre",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Cobre",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in98.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.459Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 110,
+ "fields": {
+  "codigo": "IN99",
+  "nombre": "Bota con Taco 7",
+  "slug": "jhosary-bota-con-taco-7-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "best",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in99.jpg",
+  "destacado": true,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.522Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 111,
+ "fields": {
+  "codigo": "IN100",
+  "nombre": "Bota Taco Evilla 7",
+  "slug": "jhosary-bota-taco-evilla-7-negro",
+  "marca": 10,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "380.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.528Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 112,
+ "fields": {
+  "codigo": "IN101",
+  "nombre": "Botin Texano Liso con Liga T 3",
+  "slug": "jhosary-botin-texano-liso-con-liga-t-3-negro",
+  "marca": 10,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in101.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.606Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 113,
+ "fields": {
+  "codigo": "IN102",
+  "nombre": "Botin Liga con Evilla P. Militar",
+  "slug": "jhosary-botin-liga-con-evilla-p-militar-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in102.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.699Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 114,
+ "fields": {
+  "codigo": "IN103",
+  "nombre": "Botin Planta Militar Guato",
+  "slug": "jhosary-botin-planta-militar-guato-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in103.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.785Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 115,
+ "fields": {
+  "codigo": "IN104",
+  "nombre": "Botin Planta Militar",
+  "slug": "jhosary-botin-planta-militar-cafe",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Café",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in104.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:40.865Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 116,
+ "fields": {
+  "codigo": "IN105",
+  "nombre": "Botin Taco 7 Negro Liso",
+  "slug": "jhosary-botin-taco-7-negro-liso-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in105.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:40.962Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 117,
+ "fields": {
+  "codigo": "IN106",
+  "nombre": "Botin Texano Taco 5 Liso",
+  "slug": "jhosary-botin-texano-taco-5-liso-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in106.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:41.043Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 118,
+ "fields": {
+  "codigo": "IN107",
+  "nombre": "Botin Texano Taco 5 Liso",
+  "slug": "jhosary-botin-texano-taco-5-liso-cafe",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Café",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in107.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:41.130Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 119,
+ "fields": {
+  "codigo": "IN108",
+  "nombre": "Botin Texano Taco 5 Liso",
+  "slug": "jhosary-botin-texano-taco-5-liso-camel",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Camel",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in108.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:41.209Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 120,
+ "fields": {
+  "codigo": "IN109",
+  "nombre": "Botin Texano Taco 5 Evilla",
+  "slug": "jhosary-botin-texano-taco-5-evilla-negro",
+  "marca": 10,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in109.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:41.292Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 121,
+ "fields": {
+  "codigo": "IN110",
+  "nombre": "Botin Texana Taco 3 Liso",
+  "slug": "jhosary-botin-texana-taco-3-liso-negro",
+  "marca": 10,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in110.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:41.377Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 122,
+ "fields": {
+  "codigo": "IN111",
+  "nombre": "Botin Nexford Negro",
+  "slug": "nexford-botin-nexford-negro-negro",
+  "marca": 14,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in111.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:41.456Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 123,
+ "fields": {
+  "codigo": "IN112",
+  "nombre": "Botin Calfer's Negro",
+  "slug": "calfers-botin-calfers-negro-negro",
+  "marca": 15,
+  "genero": "varon",
+  "categoria": 3,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in112.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:41.537Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 124,
+ "fields": {
+  "codigo": "IN113",
+  "nombre": "Botin Café",
+  "slug": "dangeles-botin-cafe-cafe",
+  "marca": 16,
+  "genero": "mujer",
+  "categoria": 3,
+  "color": "Café",
+  "precio": "290.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in113.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:41.615Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 125,
+ "fields": {
+  "codigo": "IN114",
+  "nombre": "Sport Blanco Hombre",
+  "slug": "pegada-sport-blanco-hombre-blanco",
+  "marca": 1,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Blanco",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in114.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:41.695Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 126,
+ "fields": {
+  "codigo": "IN115",
+  "nombre": "Sport Negro",
+  "slug": "pegada-sport-negro-negro",
+  "marca": 1,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "450.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:41.703Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 127,
+ "fields": {
+  "codigo": "IN116",
+  "nombre": "Sport Negro P. Blanca",
+  "slug": "pegada-sport-negro-p-blanca-negro",
+  "marca": 1,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "450.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in116.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:41.836Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 128,
+ "fields": {
+  "codigo": "IN117",
+  "nombre": "Sport Blanco Mujer",
+  "slug": "pegada-sport-blanco-mujer-blanco",
+  "marca": 1,
+  "genero": "mujer",
+  "categoria": 2,
+  "color": "Blanco",
+  "precio": "450.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in117.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:41.958Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 129,
+ "fields": {
+  "codigo": "IN118",
+  "nombre": "Sport Café",
+  "slug": "pegada-sport-cafe-cafe",
+  "marca": 1,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Café",
+  "precio": "450.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in118.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:42.031Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 130,
+ "fields": {
+  "codigo": "IN119",
+  "nombre": "Nike Sport Crema Niños",
+  "slug": "nike-nike-sport-crema-ninos-crema",
+  "marca": 17,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Crema",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.039Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 131,
+ "fields": {
+  "codigo": "IN120",
+  "nombre": "Nike Sport Azul Niños",
+  "slug": "nike-nike-sport-azul-ninos-azul",
+  "marca": 17,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Azul",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in120.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.097Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 132,
+ "fields": {
+  "codigo": "IN121",
+  "nombre": "Nike Sport Blanco",
+  "slug": "nike-nike-sport-blanco-blanco",
+  "marca": 17,
+  "genero": "mujer",
+  "categoria": 2,
+  "color": "Blanco",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in121.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.169Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 133,
+ "fields": {
+  "codigo": "IN122",
+  "nombre": "Nike Sport Negro",
+  "slug": "nike-nike-sport-negro-negro",
+  "marca": 17,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in122.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.239Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 134,
+ "fields": {
+  "codigo": "IN123",
+  "nombre": "Nike Sport Crema",
+  "slug": "nike-nike-sport-crema-crema",
+  "marca": 17,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Crema",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in123.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.302Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 135,
+ "fields": {
+  "codigo": "IN124",
+  "nombre": "Nike Sport Raton",
+  "slug": "nike-nike-sport-raton-raton",
+  "marca": 17,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Raton",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in124.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.368Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 136,
+ "fields": {
+  "codigo": "IN125",
+  "nombre": "Tenis de Mujer Crema",
+  "slug": "dynamic-tenis-de-mujer-crema-crema",
+  "marca": 18,
+  "genero": "mujer",
+  "categoria": 2,
+  "color": "Crema",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in125.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.451Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 137,
+ "fields": {
+  "codigo": "IN126",
+  "nombre": "Adidas Negro",
+  "slug": "adidas-adidas-negro-crema",
+  "marca": 19,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Crema",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in126.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.511Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 138,
+ "fields": {
+  "codigo": "IN127",
+  "nombre": "Adidas Veis",
+  "slug": "adidas-adidas-veis-negro",
+  "marca": 19,
+  "genero": "mujer",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in127.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.575Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 139,
+ "fields": {
+  "codigo": "IN128",
+  "nombre": "Adidas Blanco",
+  "slug": "adidas-adidas-blanco-blanco",
+  "marca": 19,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Blanco",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in128.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.653Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 140,
+ "fields": {
+  "codigo": "IN129",
+  "nombre": "Tenis New Balance Negro",
+  "slug": "new-balance-tenis-new-balance-negro-negro",
+  "marca": 20,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in129.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.714Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 141,
+ "fields": {
+  "codigo": "IN130",
+  "nombre": "Tenis New Balance Crema",
+  "slug": "new-balance-tenis-new-balance-crema-crema",
+  "marca": 20,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Crema",
+  "precio": "0.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in130.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.778Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 142,
+ "fields": {
+  "codigo": "IN131",
+  "nombre": "Zapato Negro Liso",
+  "slug": "victor-zapato-negro-liso-negro",
+  "marca": 21,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in131.jpg",
+  "destacado": false,
+  "activo": false,
+  "creado": "2026-12-10T18:29:42.857Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 143,
+ "fields": {
+  "codigo": "IN132",
+  "nombre": "Costura U Negro",
+  "slug": "victor-costura-u-negro-negro",
+  "marca": 21,
+  "genero": "varon",
+  "categoria": 1,
+  "color": "Negro",
+  "precio": "390.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in132.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:42.931Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 144,
+ "fields": {
+  "codigo": "IN133",
+  "nombre": "Tenis Azul",
+  "slug": "adidas-tenis-azul-azul",
+  "marca": 19,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Azul",
+  "precio": "500.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in133.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:43.009Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 145,
+ "fields": {
+  "codigo": "IN134",
+  "nombre": "Tenis Negro",
+  "slug": "adidas-tenis-negro-negro",
+  "marca": 19,
+  "genero": "varon",
+  "categoria": 2,
+  "color": "Negro",
+  "precio": "500.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in134.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:43.087Z"
+ }
+},
+{
+ "model": "tienda.producto",
+ "pk": 146,
+ "fields": {
+  "codigo": "IN135",
+  "nombre": "Tenis Negro con Detalle",
+  "slug": "adidas-tenis-negro-con-detalle-negro",
+  "marca": 19,
+  "genero": "varon",
+  "categoria": 4,
+  "color": "Negro",
+  "precio": "500.00",
+  "precio_antes": null,
+  "precio_usd": null,
+  "etiqueta": "",
+  "sello": "",
+  "descripcion": "",
+  "imagen": "productos/in135.jpg",
+  "destacado": false,
+  "activo": true,
+  "creado": "2026-12-10T18:29:43.161Z"
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 58,
+ "fields": {
+  "producto": 12,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 59,
+ "fields": {
+  "producto": 13,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 60,
+ "fields": {
+  "producto": 14,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 61,
+ "fields": {
+  "producto": 15,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 62,
+ "fields": {
+  "producto": 17,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 63,
+ "fields": {
+  "producto": 18,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 64,
+ "fields": {
+  "producto": 18,
+  "numero": 40,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 65,
+ "fields": {
+  "producto": 18,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 66,
+ "fields": {
+  "producto": 19,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 67,
+ "fields": {
+  "producto": 19,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 68,
+ "fields": {
+  "producto": 19,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 69,
+ "fields": {
+  "producto": 19,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 70,
+ "fields": {
+  "producto": 19,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 71,
+ "fields": {
+  "producto": 20,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 72,
+ "fields": {
+  "producto": 20,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 73,
+ "fields": {
+  "producto": 22,
+  "numero": 38,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 74,
+ "fields": {
+  "producto": 22,
+  "numero": 39,
+  "stock": 3
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 75,
+ "fields": {
+  "producto": 22,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 76,
+ "fields": {
+  "producto": 22,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 77,
+ "fields": {
+  "producto": 23,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 78,
+ "fields": {
+  "producto": 24,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 79,
+ "fields": {
+  "producto": 24,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 80,
+ "fields": {
+  "producto": 24,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 81,
+ "fields": {
+  "producto": 25,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 82,
+ "fields": {
+  "producto": 25,
+  "numero": 39,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 83,
+ "fields": {
+  "producto": 25,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 84,
+ "fields": {
+  "producto": 26,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 85,
+ "fields": {
+  "producto": 27,
+  "numero": 38,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 86,
+ "fields": {
+  "producto": 27,
+  "numero": 39,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 87,
+ "fields": {
+  "producto": 27,
+  "numero": 40,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 88,
+ "fields": {
+  "producto": 27,
+  "numero": 41,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 89,
+ "fields": {
+  "producto": 28,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 90,
+ "fields": {
+  "producto": 29,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 91,
+ "fields": {
+  "producto": 30,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 92,
+ "fields": {
+  "producto": 30,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 93,
+ "fields": {
+  "producto": 31,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 94,
+ "fields": {
+  "producto": 31,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 95,
+ "fields": {
+  "producto": 32,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 96,
+ "fields": {
+  "producto": 33,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 97,
+ "fields": {
+  "producto": 33,
+  "numero": 39,
+  "stock": 3
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 98,
+ "fields": {
+  "producto": 33,
+  "numero": 40,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 99,
+ "fields": {
+  "producto": 33,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 100,
+ "fields": {
+  "producto": 37,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 101,
+ "fields": {
+  "producto": 37,
+  "numero": 39,
+  "stock": 3
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 102,
+ "fields": {
+  "producto": 37,
+  "numero": 41,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 103,
+ "fields": {
+  "producto": 38,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 104,
+ "fields": {
+  "producto": 38,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 105,
+ "fields": {
+  "producto": 39,
+  "numero": 41,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 106,
+ "fields": {
+  "producto": 39,
+  "numero": 42,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 107,
+ "fields": {
+  "producto": 40,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 108,
+ "fields": {
+  "producto": 40,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 109,
+ "fields": {
+  "producto": 40,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 110,
+ "fields": {
+  "producto": 41,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 111,
+ "fields": {
+  "producto": 41,
+  "numero": 42,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 112,
+ "fields": {
+  "producto": 42,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 113,
+ "fields": {
+  "producto": 42,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 114,
+ "fields": {
+  "producto": 42,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 115,
+ "fields": {
+  "producto": 43,
+  "numero": 34,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 116,
+ "fields": {
+  "producto": 43,
+  "numero": 36,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 117,
+ "fields": {
+  "producto": 44,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 118,
+ "fields": {
+  "producto": 44,
+  "numero": 39,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 119,
+ "fields": {
+  "producto": 44,
+  "numero": 40,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 120,
+ "fields": {
+  "producto": 44,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 121,
+ "fields": {
+  "producto": 44,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 122,
+ "fields": {
+  "producto": 45,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 123,
+ "fields": {
+  "producto": 45,
+  "numero": 39,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 124,
+ "fields": {
+  "producto": 45,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 125,
+ "fields": {
+  "producto": 45,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 126,
+ "fields": {
+  "producto": 45,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 127,
+ "fields": {
+  "producto": 46,
+  "numero": 38,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 128,
+ "fields": {
+  "producto": 46,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 129,
+ "fields": {
+  "producto": 47,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 130,
+ "fields": {
+  "producto": 47,
+  "numero": 41,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 131,
+ "fields": {
+  "producto": 49,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 132,
+ "fields": {
+  "producto": 49,
+  "numero": 39,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 133,
+ "fields": {
+  "producto": 49,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 134,
+ "fields": {
+  "producto": 49,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 135,
+ "fields": {
+  "producto": 49,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 136,
+ "fields": {
+  "producto": 50,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 137,
+ "fields": {
+  "producto": 50,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 138,
+ "fields": {
+  "producto": 51,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 139,
+ "fields": {
+  "producto": 51,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 140,
+ "fields": {
+  "producto": 51,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 141,
+ "fields": {
+  "producto": 52,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 142,
+ "fields": {
+  "producto": 53,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 143,
+ "fields": {
+  "producto": 54,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 144,
+ "fields": {
+  "producto": 55,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 145,
+ "fields": {
+  "producto": 55,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 146,
+ "fields": {
+  "producto": 55,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 147,
+ "fields": {
+  "producto": 57,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 148,
+ "fields": {
+  "producto": 59,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 149,
+ "fields": {
+  "producto": 60,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 150,
+ "fields": {
+  "producto": 61,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 151,
+ "fields": {
+  "producto": 62,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 152,
+ "fields": {
+  "producto": 62,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 153,
+ "fields": {
+  "producto": 62,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 154,
+ "fields": {
+  "producto": 62,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 155,
+ "fields": {
+  "producto": 63,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 156,
+ "fields": {
+  "producto": 63,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 157,
+ "fields": {
+  "producto": 63,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 158,
+ "fields": {
+  "producto": 64,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 159,
+ "fields": {
+  "producto": 64,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 160,
+ "fields": {
+  "producto": 65,
+  "numero": 38,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 161,
+ "fields": {
+  "producto": 65,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 162,
+ "fields": {
+  "producto": 66,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 163,
+ "fields": {
+  "producto": 66,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 164,
+ "fields": {
+  "producto": 66,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 165,
+ "fields": {
+  "producto": 67,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 166,
+ "fields": {
+  "producto": 67,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 167,
+ "fields": {
+  "producto": 67,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 168,
+ "fields": {
+  "producto": 67,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 169,
+ "fields": {
+  "producto": 67,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 170,
+ "fields": {
+  "producto": 68,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 171,
+ "fields": {
+  "producto": 68,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 172,
+ "fields": {
+  "producto": 68,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 173,
+ "fields": {
+  "producto": 69,
+  "numero": 38,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 174,
+ "fields": {
+  "producto": 69,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 175,
+ "fields": {
+  "producto": 70,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 176,
+ "fields": {
+  "producto": 71,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 177,
+ "fields": {
+  "producto": 71,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 178,
+ "fields": {
+  "producto": 71,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 179,
+ "fields": {
+  "producto": 72,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 180,
+ "fields": {
+  "producto": 72,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 181,
+ "fields": {
+  "producto": 72,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 182,
+ "fields": {
+  "producto": 72,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 183,
+ "fields": {
+  "producto": 73,
+  "numero": 38,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 184,
+ "fields": {
+  "producto": 74,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 185,
+ "fields": {
+  "producto": 75,
+  "numero": 38,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 186,
+ "fields": {
+  "producto": 75,
+  "numero": 39,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 187,
+ "fields": {
+  "producto": 75,
+  "numero": 40,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 188,
+ "fields": {
+  "producto": 75,
+  "numero": 41,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 189,
+ "fields": {
+  "producto": 75,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 190,
+ "fields": {
+  "producto": 76,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 191,
+ "fields": {
+  "producto": 77,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 192,
+ "fields": {
+  "producto": 77,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 193,
+ "fields": {
+  "producto": 77,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 194,
+ "fields": {
+  "producto": 78,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 195,
+ "fields": {
+  "producto": 78,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 196,
+ "fields": {
+  "producto": 78,
+  "numero": 40,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 197,
+ "fields": {
+  "producto": 78,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 198,
+ "fields": {
+  "producto": 78,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 199,
+ "fields": {
+  "producto": 79,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 200,
+ "fields": {
+  "producto": 79,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 201,
+ "fields": {
+  "producto": 79,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 202,
+ "fields": {
+  "producto": 80,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 203,
+ "fields": {
+  "producto": 80,
+  "numero": 39,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 204,
+ "fields": {
+  "producto": 80,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 205,
+ "fields": {
+  "producto": 81,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 206,
+ "fields": {
+  "producto": 81,
+  "numero": 40,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 207,
+ "fields": {
+  "producto": 81,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 208,
+ "fields": {
+  "producto": 81,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 209,
+ "fields": {
+  "producto": 82,
+  "numero": 38,
+  "stock": 3
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 210,
+ "fields": {
+  "producto": 82,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 211,
+ "fields": {
+  "producto": 82,
+  "numero": 40,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 212,
+ "fields": {
+  "producto": 82,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 213,
+ "fields": {
+  "producto": 82,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 214,
+ "fields": {
+  "producto": 83,
+  "numero": 38,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 215,
+ "fields": {
+  "producto": 83,
+  "numero": 39,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 216,
+ "fields": {
+  "producto": 83,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 217,
+ "fields": {
+  "producto": 83,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 218,
+ "fields": {
+  "producto": 84,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 219,
+ "fields": {
+  "producto": 84,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 220,
+ "fields": {
+  "producto": 84,
+  "numero": 40,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 221,
+ "fields": {
+  "producto": 84,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 222,
+ "fields": {
+  "producto": 85,
+  "numero": 36,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 223,
+ "fields": {
+  "producto": 85,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 224,
+ "fields": {
+  "producto": 85,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 225,
+ "fields": {
+  "producto": 86,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 226,
+ "fields": {
+  "producto": 86,
+  "numero": 37,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 227,
+ "fields": {
+  "producto": 86,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 228,
+ "fields": {
+  "producto": 87,
+  "numero": 36,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 229,
+ "fields": {
+  "producto": 87,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 230,
+ "fields": {
+  "producto": 88,
+  "numero": 35,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 231,
+ "fields": {
+  "producto": 88,
+  "numero": 36,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 232,
+ "fields": {
+  "producto": 88,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 233,
+ "fields": {
+  "producto": 90,
+  "numero": 34,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 234,
+ "fields": {
+  "producto": 90,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 235,
+ "fields": {
+  "producto": 90,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 236,
+ "fields": {
+  "producto": 91,
+  "numero": 34,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 237,
+ "fields": {
+  "producto": 91,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 238,
+ "fields": {
+  "producto": 91,
+  "numero": 36,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 239,
+ "fields": {
+  "producto": 92,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 240,
+ "fields": {
+  "producto": 92,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 241,
+ "fields": {
+  "producto": 94,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 242,
+ "fields": {
+  "producto": 95,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 243,
+ "fields": {
+  "producto": 96,
+  "numero": 36,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 244,
+ "fields": {
+  "producto": 96,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 245,
+ "fields": {
+  "producto": 97,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 246,
+ "fields": {
+  "producto": 97,
+  "numero": 36,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 247,
+ "fields": {
+  "producto": 98,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 248,
+ "fields": {
+  "producto": 98,
+  "numero": 36,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 249,
+ "fields": {
+  "producto": 98,
+  "numero": 37,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 250,
+ "fields": {
+  "producto": 99,
+  "numero": 37,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 251,
+ "fields": {
+  "producto": 99,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 252,
+ "fields": {
+  "producto": 101,
+  "numero": 34,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 253,
+ "fields": {
+  "producto": 101,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 254,
+ "fields": {
+  "producto": 101,
+  "numero": 36,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 255,
+ "fields": {
+  "producto": 101,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 256,
+ "fields": {
+  "producto": 101,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 257,
+ "fields": {
+  "producto": 102,
+  "numero": 34,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 258,
+ "fields": {
+  "producto": 103,
+  "numero": 34,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 259,
+ "fields": {
+  "producto": 103,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 260,
+ "fields": {
+  "producto": 103,
+  "numero": 36,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 261,
+ "fields": {
+  "producto": 106,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 262,
+ "fields": {
+  "producto": 106,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 263,
+ "fields": {
+  "producto": 108,
+  "numero": 34,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 264,
+ "fields": {
+  "producto": 108,
+  "numero": 35,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 265,
+ "fields": {
+  "producto": 109,
+  "numero": 34,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 266,
+ "fields": {
+  "producto": 109,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 267,
+ "fields": {
+  "producto": 109,
+  "numero": 38,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 268,
+ "fields": {
+  "producto": 110,
+  "numero": 36,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 269,
+ "fields": {
+  "producto": 110,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 270,
+ "fields": {
+  "producto": 113,
+  "numero": 34,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 271,
+ "fields": {
+  "producto": 113,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 272,
+ "fields": {
+  "producto": 114,
+  "numero": 34,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 273,
+ "fields": {
+  "producto": 114,
+  "numero": 35,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 274,
+ "fields": {
+  "producto": 114,
+  "numero": 36,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 275,
+ "fields": {
+  "producto": 114,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 276,
+ "fields": {
+  "producto": 114,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 277,
+ "fields": {
+  "producto": 115,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 278,
+ "fields": {
+  "producto": 116,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 279,
+ "fields": {
+  "producto": 116,
+  "numero": 36,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 280,
+ "fields": {
+  "producto": 116,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 281,
+ "fields": {
+  "producto": 117,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 282,
+ "fields": {
+  "producto": 117,
+  "numero": 36,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 283,
+ "fields": {
+  "producto": 117,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 284,
+ "fields": {
+  "producto": 117,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 285,
+ "fields": {
+  "producto": 118,
+  "numero": 35,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 286,
+ "fields": {
+  "producto": 118,
+  "numero": 36,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 287,
+ "fields": {
+  "producto": 118,
+  "numero": 37,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 288,
+ "fields": {
+  "producto": 119,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 289,
+ "fields": {
+  "producto": 119,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 290,
+ "fields": {
+  "producto": 120,
+  "numero": 34,
+  "stock": 0
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 291,
+ "fields": {
+  "producto": 122,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 292,
+ "fields": {
+  "producto": 122,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 293,
+ "fields": {
+  "producto": 124,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 294,
+ "fields": {
+  "producto": 125,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 295,
+ "fields": {
+  "producto": 129,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 296,
+ "fields": {
+  "producto": 129,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 297,
+ "fields": {
+  "producto": 129,
+  "numero": 39,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 298,
+ "fields": {
+  "producto": 132,
+  "numero": 34,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 299,
+ "fields": {
+  "producto": 132,
+  "numero": 35,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 300,
+ "fields": {
+  "producto": 132,
+  "numero": 36,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 301,
+ "fields": {
+  "producto": 132,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 302,
+ "fields": {
+  "producto": 133,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 303,
+ "fields": {
+  "producto": 133,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 304,
+ "fields": {
+  "producto": 133,
+  "numero": 40,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 305,
+ "fields": {
+  "producto": 134,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 306,
+ "fields": {
+  "producto": 134,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 307,
+ "fields": {
+  "producto": 134,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 308,
+ "fields": {
+  "producto": 135,
+  "numero": 40,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 309,
+ "fields": {
+  "producto": 135,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 310,
+ "fields": {
+  "producto": 137,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 311,
+ "fields": {
+  "producto": 138,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 312,
+ "fields": {
+  "producto": 139,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 313,
+ "fields": {
+  "producto": 139,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 314,
+ "fields": {
+  "producto": 140,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 315,
+ "fields": {
+  "producto": 140,
+  "numero": 42,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 316,
+ "fields": {
+  "producto": 143,
+  "numero": 38,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 317,
+ "fields": {
+  "producto": 143,
+  "numero": 39,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 318,
+ "fields": {
+  "producto": 143,
+  "numero": 40,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 319,
+ "fields": {
+  "producto": 143,
+  "numero": 41,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 320,
+ "fields": {
+  "producto": 144,
+  "numero": 38,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 321,
+ "fields": {
+  "producto": 144,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 322,
+ "fields": {
+  "producto": 145,
+  "numero": 37,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 323,
+ "fields": {
+  "producto": 145,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 324,
+ "fields": {
+  "producto": 145,
+  "numero": 39,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 325,
+ "fields": {
+  "producto": 146,
+  "numero": 37,
+  "stock": 2
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 326,
+ "fields": {
+  "producto": 146,
+  "numero": 38,
+  "stock": 1
+ }
+},
+{
+ "model": "tienda.talla",
+ "pk": 327,
+ "fields": {
+  "producto": 146,
+  "numero": 39,
+  "stock": 2
+ }
+}
+]

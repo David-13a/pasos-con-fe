@@ -1,0 +1,32 @@
+# Plano de Render: crea la base PostgreSQL y la tienda en un solo paso.
+# Render > New > Blueprint > elegir este repositorio.
+databases:
+  - name: bd-pasosconfe
+    databaseName: pasosconfe
+    plan: free
+
+services:
+  - type: web
+    name: pasos-con-fe
+    runtime: python
+    plan: free
+    buildCommand: bash build.sh
+    startCommand: gunicorn config.wsgi:application
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: bd-pasosconfe
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEBUG
+        value: "0"
+      - key: WEB_CONCURRENCY
+        value: "2"
+      # Render te pedirá escribir estos dos al crear el servicio:
+      - key: ADMIN_USUARIO
+        sync: false
+      - key: ADMIN_CLAVE
+        sync: false

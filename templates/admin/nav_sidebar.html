@@ -1,0 +1,9 @@
+{% load i18n %}
+<button class="sticky toggle-nav-sidebar" id="toggle-nav-sidebar" aria-label="{% translate 'Toggle navigation' %}"></button>
+<nav class="sticky" id="nav-sidebar" aria-label="{% translate 'Sidebar' %}">
+  <div class="filtro-menu">
+    <svg aria-hidden="true"><use href="#p-lupa"/></svg>
+    <input type="search" id="nav-filter" placeholder="Buscar en menú…" aria-label="{% translate 'Filter navigation items' %}">
+  </div>
+  {% include 'admin/app_list.html' with app_list=available_apps show_changelinks=False %}
+</nav>

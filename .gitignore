@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+db.sqlite3
+# Las fotos de productos, logos, portada y QR SÍ se suben (las usa la web).
+# Los comprobantes de pago de clientes NO (son datos privados).
+media/comprobantes/
+staticfiles/
+respaldos/
+*.sqlite3
+.env
+datos_desde_sqlite.json
+carga/

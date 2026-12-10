@@ -1,0 +1,36 @@
+{% extends "tienda/base.html" %}
+{% load static %}
+{% block contenido %}
+<section class="portada">
+  <div class="portada__texto">
+    <h1 class="portada__titulo">{{ config.portada_titulo }}</h1>
+    <p class="portada__bajada">{{ config.portada_bajada }}</p>
+    <div class="portada__botones">
+      <a class="boton boton--dorado" href="{% url 'tienda:catalogo' %}">Ver Catálogo {% now "Y" %}</a>
+    </div>
+  </div>
+  <div class="portada__foto{% if not config.portada_foto %} portada__foto--vacia{% endif %}">
+    {% if config.portada_foto %}<img src="{{ config.portada_foto.url }}" alt="">
+    {% else %}<img src="{% static 'tienda/img/zapato.svg' %}" alt="">{% endif %}
+  </div>
+</section>
+
+{% if marcas_logos %}
+<nav class="franja-marcas" aria-label="Marcas que trabajamos">
+  <ul class="envoltura franja-marcas__lista">
+    {% for m in marcas_logos %}
+    <li><a href="{% url 'tienda:catalogo' %}?marca={{ m.id }}">
+      {% if m.logo %}<img src="{{ m.logo.url }}" alt="{{ m.nombre }}">{% else %}<span class="marca-texto">{{ m.nombre }}</span>{% endif %}
+    </a></li>
+    {% endfor %}
+  </ul>
+</nav>
+{% endif %}
+
+<div class="fondo-suave">
+{% url 'tienda:catalogo' as accion_filtros %}
+{% with antetitulo="Catálogo digital" titulo="Nuestros destacados - Zapatos brasileros de calidad" %}
+  {% include "tienda/_listado.html" %}
+{% endwith %}
+</div>
+{% endblock %}

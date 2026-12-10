@@ -1,0 +1,30 @@
+{% extends "tienda/base.html" %}
+{% block titulo %}Hacer el pedido · Pasos con Fe{% endblock %}
+{% block contenido %}
+<section class="envoltura seccion checkout">
+  <form method="post" class="formulario" novalidate>
+    <h1>Hacer el pedido</h1>
+    {% csrf_token %}
+    {% for campo in form %}
+      <div class="campo{% if campo.errors %} campo--error{% endif %}" {% if campo.name == "direccion" %}data-solo-envio{% endif %}>
+        {% if campo.name == "entrega" or campo.name == "metodo_pago" %}
+          <fieldset><legend>{{ campo.label }}</legend>{{ campo }}</fieldset>
+        {% else %}
+          {{ campo.label_tag }}{{ campo }}
+        {% endif %}
+        {% for e in campo.errors %}<p class="error">{{ e }}</p>{% endfor %}
+      </div>
+    {% endfor %}
+    <button class="boton" type="submit">Confirmar pedido</button>
+    <p class="nota">Al confirmar, separamos tus zapatos y te mostramos cómo pagar.</p>
+  </form>
+
+  <aside class="recibo">
+    <p class="recibo__titulo">Recibo</p>
+    {% for i in items %}
+    <div class="recibo__linea"><span>{{ i.cantidad }} × {{ i.producto }} · talla {{ i.talla }}</span><span class="recibo__monto">Bs {{ i.subtotal|floatformat:"-2" }}</span></div>
+    {% endfor %}
+    <div class="recibo__linea recibo__total"><span>Total</span><span>Bs {{ total|floatformat:"-2" }}</span></div>
+  </aside>
+</section>
+{% endblock %}

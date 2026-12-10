@@ -1,0 +1,48 @@
+{% extends "tienda/base.html" %}
+{% block titulo %}Pedido {{ pedido.codigo }} · Pasos con Fe{% endblock %}
+{% block contenido %}
+<section class="envoltura seccion checkout">
+  <div>
+    <h1>Pedido {{ pedido.codigo }}</h1>
+    <p class="estado estado--{{ pedido.estado }}">{{ pedido.get_estado_display }}</p>
+    <p class="nota">Guarda esta página: con el código {{ pedido.codigo }} puedes ver cómo va tu pedido.</p>
+
+    {% if pedido.estado == "cancelado" %}
+      <p>Este pedido fue cancelado. Si fue un error, escríbenos por WhatsApp.</p>
+    {% elif pedido.metodo_pago == "qr" and pedido.estado == "nuevo" %}
+      <h2>Paga con QR</h2>
+      {% if config.qr_pago %}
+        <img class="qr" src="{{ config.qr_pago.url }}" alt="QR para pagar a Pasos con Fe">
+      {% else %}
+        <p class="aviso aviso--info">El QR de pago aún no está cargado. Escríbenos por WhatsApp y te lo enviamos.</p>
+      {% endif %}
+      <p>Monto exacto: <strong>Bs {{ pedido.total|floatformat:"-2" }}</strong></p>
+      <p>{{ config.instrucciones_pago }}</p>
+      <form method="post" enctype="multipart/form-data" class="formulario">
+        {% csrf_token %}
+        <div class="campo{% if form.comprobante.errors %} campo--error{% endif %}">
+          {{ form.comprobante.label_tag }}
+          <input type="file" name="comprobante" accept="image/*" id="id_comprobante">
+          {% for e in form.comprobante.errors %}<p class="error">{{ e }}</p>{% endfor %}
+        </div>
+        <button class="boton" type="submit">Enviar comprobante</button>
+      </form>
+    {% elif pedido.estado == "verificar" %}
+      <p>Estamos revisando tu comprobante. Te avisaremos por WhatsApp apenas lo confirmemos.</p>
+    {% elif pedido.metodo_pago == "tienda" and pedido.estado == "nuevo" %}
+      <p>Te separamos los zapatos. Paga al recogerlos en la tienda: {{ config.direccion }}.</p>
+    {% endif %}
+
+    <p><a class="boton boton--whatsapp" href="{{ whatsapp_pedido }}" target="_blank" rel="noopener">Avisar por WhatsApp</a></p>
+  </div>
+
+  <aside class="recibo">
+    <p class="recibo__titulo">Recibo</p>
+    {% for i in pedido.items.all %}
+    <div class="recibo__linea"><span>{{ i.cantidad }} × {{ i.descripcion }} · talla {{ i.talla }}</span><span class="recibo__monto">Bs {{ i.subtotal|floatformat:"-2" }}</span></div>
+    {% endfor %}
+    <div class="recibo__linea"><span>{{ pedido.get_entrega_display }}</span><span>{% if pedido.entrega == "envio" %}{{ pedido.direccion }}{% endif %}</span></div>
+    <div class="recibo__linea recibo__total"><span>Total</span><span>Bs {{ pedido.total|floatformat:"-2" }}</span></div>
+  </aside>
+</section>
+{% endblock %}

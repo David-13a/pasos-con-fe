@@ -1,0 +1,9 @@
+django>=5.2,<5.3
+pillow>=11
+psycopg[binary]>=3.2
+openpyxl>=3.1
+
+# --- para publicar en internet (Render) ---
+gunicorn>=23.0          # servidor web de producción (Linux)
+whitenoise>=6.8         # sirve los archivos CSS/JS
+dj-database-url>=2.3    # lee la dirección DATABASE_URL de la base

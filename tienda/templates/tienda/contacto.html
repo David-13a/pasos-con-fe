@@ -1,0 +1,20 @@
+{% extends "tienda/base.html" %}
+{% block titulo %}Contacto · Pasos con Fe{% endblock %}
+{% block contenido %}
+<div class="fondo-suave">
+<section class="envoltura seccion contacto">
+  <div>
+    <p class="antetitulo">Contacto</p>
+    <h1 class="listado__titulo">Visítanos o escríbenos</h1>
+    <dl class="contacto__datos">
+      <dt>Dirección</dt><dd>{{ config.direccion }}</dd>
+      <dt>Horario</dt><dd>{{ config.horario }}</dd>
+      <dt>WhatsApp</dt><dd>{{ config.whatsapp_local }}</dd>
+    </dl>
+    <a class="boton boton--whatsapp" href="{{ whatsapp_hola }}" target="_blank" rel="noopener">
+      <svg width="18" height="18" aria-hidden="true"><use href="#i-whatsapp"/></svg> Escribir por WhatsApp</a>
+  </div>
+  <div>{% include "tienda/_mapa.html" %}</div>
+</section>
+</div>
+{% endblock %}

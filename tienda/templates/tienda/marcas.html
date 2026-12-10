@@ -1,0 +1,18 @@
+{% extends "tienda/base.html" %}
+{% block titulo %}Marcas · Pasos con Fe{% endblock %}
+{% block contenido %}
+<div class="fondo-suave">
+<section class="envoltura seccion">
+  <p class="antetitulo">Marcas</p>
+  <h1 class="listado__titulo">Marcas brasileñas que trabajamos</h1>
+  <ul class="marcas-grilla">
+    {% for m in marcas %}
+    <li><a href="{% url 'tienda:catalogo' %}?marca={{ m.id }}">
+      {% if m.logo %}<img src="{{ m.logo.url }}" alt="{{ m.nombre }}">{% else %}<span class="marca-texto">{{ m.nombre }}</span>{% endif %}
+      <small>{{ m.modelos }} modelo{{ m.modelos|pluralize }}</small>
+    </a></li>
+    {% endfor %}
+  </ul>
+</section>
+</div>
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends "tienda/base.html" %}
+{% block titulo %}Tu carrito · Pasos con Fe{% endblock %}
+{% block contenido %}
+<section class="envoltura seccion angosto">
+  <h1>Tu carrito</h1>
+  {% if items %}
+  <div class="recibo">
+    <p class="recibo__titulo">Recibo</p>
+    {% for i in items %}
+    <div class="recibo__linea">
+      <div>
+        <a href="{{ i.producto.get_absolute_url }}"><strong>{{ i.producto }}</strong></a><br>
+        <small>Talla {{ i.talla }} · Bs {{ i.producto.precio|floatformat:"-2" }} c/u</small>
+      </div>
+      <form method="post" action="{% url 'tienda:carrito_cambiar' i.clave %}" class="cantidad">
+        {% csrf_token %}
+        <label class="oculto" for="c{{ forloop.counter }}">Cantidad</label>
+        <input id="c{{ forloop.counter }}" type="number" name="cantidad" min="1" max="20" value="{{ i.cantidad }}" data-autoenviar>
+        <button class="enlace sin-js" type="submit" name="accion" value="cambiar">Actualizar</button>
+        <button class="enlace" type="submit" name="accion" value="quitar">Quitar</button>
+      </form>
+      <p class="recibo__monto">Bs {{ i.subtotal|floatformat:"-2" }}</p>
+    </div>
+    {% endfor %}
+    <div class="recibo__linea recibo__total"><span>Total</span><span>Bs {{ total|floatformat:"-2" }}</span></div>
+  </div>
+  <div class="acciones">
+    <a class="boton" href="{% url 'tienda:checkout' %}">Hacer el pedido</a>
+    <a class="enlace" href="{% url 'tienda:catalogo' %}">Seguir viendo zapatos</a>
+  </div>
+  {% else %}
+  <p class="vacio">Tu carrito está vacío. <a href="{% url 'tienda:varon' %}">Ver zapatos de varón</a> o <a href="{% url 'tienda:mujer' %}">de mujer</a>.</p>
+  {% endif %}
+</section>
+{% endblock %}

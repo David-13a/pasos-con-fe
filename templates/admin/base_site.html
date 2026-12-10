@@ -1,0 +1,79 @@
+{% extends "admin/base.html" %}
+{% load static %}
+
+{% block title %}{% if subtitle %}{{ subtitle }} | {% endif %}{{ title }} | Pasos con Fe · Panel{% endblock %}
+
+{% block extrastyle %}
+  {{ block.super }}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="{% static 'tienda/img/icono.svg' %}" type="image/svg+xml">
+{% endblock %}
+
+{% block extrahead %}
+  {{ block.super }}
+  {# Va aquí (y no en extrastyle) para cargarse después de los estilos propios de cada página de Django. #}
+  <link rel="stylesheet" href="{% static 'tienda/css/panel.css' %}">
+  {# El panel empieza en modo oscuro; el botón de la luna/sol lo cambia. #}
+  <script>if (!localStorage.getItem("theme")) localStorage.setItem("theme", "dark"); document.documentElement.dataset.theme = localStorage.getItem("theme");</script>
+{% endblock %}
+
+{% block branding %}
+<a class="marca-panel" href="{% url 'admin:index' %}">
+  <img src="{% static 'tienda/img/logo.svg' %}" alt="" width="52" height="18">
+  <span><strong>Pasos con Fe</strong><small>Administración / Panel de Control</small></span>
+</a>
+{% if user.is_anonymous %}{% include "admin/color_theme_toggle.html" %}{% endif %}
+{% endblock %}
+
+{% block welcome-msg %}
+<span class="bienvenida">
+  <span class="avatar" aria-hidden="true">{% firstof user.get_short_name user.get_username as nombre %}{{ nombre|slice:":1"|upper }}</span>
+  <span><strong>Bienvenido, {% firstof user.get_short_name user.get_username|capfirst %}</strong><small class="en-linea">En línea</small></span>
+</span>
+{% endblock %}
+
+{% block userlinks %}
+  {% if site_url %}
+  <a class="enlace-icono" href="{{ site_url }}" target="_blank" rel="noopener">
+    <svg><use href="#p-externo"/></svg>Ver Sitio Web</a>
+  {% endif %}
+  {% if user.has_usable_password %}
+  <a class="enlace-icono" href="{% url 'admin:password_change' %}">
+    <svg><use href="#p-candado"/></svg>Cambiar Contraseña</a>
+  {% endif %}
+  <form id="logout-form" method="post" action="{% url 'admin:logout' %}">
+    {% csrf_token %}
+    <button type="submit" class="enlace-icono"><svg><use href="#p-salir"/></svg>Cerrar Sesión</button>
+  </form>
+  <a class="campana" href="{% url 'admin:tienda_pedido_changelist' %}?estado__in=nuevo,verificar"
+     title="{{ panel_avisos|default:0 }} pedido{{ panel_avisos|pluralize }} por atender"
+     aria-label="{{ panel_avisos|default:0 }} pedido{{ panel_avisos|pluralize }} por atender">
+    <svg><use href="#p-campana"/></svg>{% if panel_avisos %}<span class="globo">{{ panel_avisos }}</span>{% endif %}
+  </a>
+  {% include "admin/color_theme_toggle.html" %}
+{% endblock %}
+
+{% block nav-global %}{% endblock %}
+
+{% block extrabody %}
+<svg xmlns="http://www.w3.org/2000/svg" class="base-svgs" aria-hidden="true">
+  <defs><style>.t{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}</style></defs>
+  <symbol viewBox="0 0 24 24" id="p-externo"><path class="t" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-candado"><path class="t" d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-salir"><path class="t" d="M10 4H5v16h5M15 8l4 4-4 4M19 12H9"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-campana"><path class="t" d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-grupos"><path class="t" d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6 9c.6-3.2 3-5 6-5s5.4 1.8 6 5M16 4.5a3.3 3.3 0 0 1 0 6.3M18.5 15c1.4.7 2.3 2.4 2.5 5"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-usuarios"><path class="t" d="M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 9.5c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-carpeta"><path class="t" d="M3 6.5V18a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V8.5a1 1 0 0 0-1-1h-8l-2-2.5H4a1 1 0 0 0-1 1.5Z"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-engranaje"><path class="t" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/><path class="t" d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></symbol>
+  <symbol viewBox="0 0 32 32" id="p-whatsapp"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c0-.2-.3-.3-.6-.5Z"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-etiqueta"><path class="t" d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9zM7.5 7.5h.01"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-carrito"><path class="t" d="M3 4h2.2l2.3 11h10.8l2-8H6.3M9.5 20a1 1 0 1 0 0-.1M17.5 20a1 1 0 1 0 0-.1"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-caja"><path class="t" d="m12 3 8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9M8 5.2l8 4.5"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-lapiz"><path class="t" d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-basura"><path class="t" d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></symbol>
+  <symbol viewBox="0 0 24 24" id="p-lupa"><path class="t" d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm5-2 4 4"/></symbol>
+</svg>
+{% endblock %}
