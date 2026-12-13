@@ -103,6 +103,12 @@ else:
         }
     }
 
+# Si la base se comparte con otro sistema (el invernadero en Render), la tienda
+# guarda TODAS sus tablas en un esquema propio ("cajón" aparte) y no toca las otras.
+DB_ESQUEMA = os.environ.get("DB_ESQUEMA", "").strip()
+if DB_ESQUEMA:
+    DATABASES["default"].setdefault("OPTIONS", {})["options"] = f"-c search_path={DB_ESQUEMA}"
+
 AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.MinimumLengthValidator"},
     {"NAME": "django.contrib.auth.password_validation.CommonPasswordValidator"},

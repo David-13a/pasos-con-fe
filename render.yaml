@@ -1,10 +1,6 @@
-# Plano de Render: crea la base PostgreSQL y la tienda en un solo paso.
-# Render > New > Blueprint > elegir este repositorio.
-databases:
-  - name: bd-pasosconfe
-    databaseName: pasosconfe
-    plan: free
-
+# Plano de Render para la tienda.
+# La base de datos se COMPARTE con el invernadero (Render permite una sola gratis):
+# la tienda guarda sus tablas en el esquema "tienda", separado del invernadero.
 services:
   - type: web
     name: pasos-con-fe
@@ -15,17 +11,18 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: "3.12.8"
-      - key: DATABASE_URL
-        fromDatabase:
-          name: bd-pasosconfe
-          property: connectionString
+      - key: DB_ESQUEMA
+        value: "tienda"
       - key: SECRET_KEY
         generateValue: true
       - key: DEBUG
         value: "0"
       - key: WEB_CONCURRENCY
         value: "2"
-      # Render te pedirá escribir estos dos al crear el servicio:
+      # Render te pedirá escribir estos tres al crear el servicio:
+      # DATABASE_URL = "Internal Database URL" de la base del invernadero.
+      - key: DATABASE_URL
+        sync: false
       - key: ADMIN_USUARIO
         sync: false
       - key: ADMIN_CLAVE
